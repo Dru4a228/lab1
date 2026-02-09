@@ -1,0 +1,8 @@
+type,model,manufacturer,payload,speed
+plane,Boeing 737,Boeing,5000,20.5
+plane,Airbus A320,Airbus,4500,16.8
+helicopter,Mi-8,Миль,800,4.0
+helicopter,Ka-226,Камов,600,1.5
+plane,Boeing 747,Boeing,13000,76.0
+helicopter,Robinson R44,Robinson,650,0.4
+plane,Ил-76,Ильюшин,4000,47.0
