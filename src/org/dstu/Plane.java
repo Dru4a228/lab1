@@ -35,4 +35,9 @@ public class Plane extends Aircraft implements AircraftOperations{
         System.out.println("Грузоподъёмность: " + getPayload());
         System.out.println("Максимальная скорость: " + getSpeed());
     }
+
+    @Override
+    public int compareTo(Object o) {
+        ;
+    }
 }

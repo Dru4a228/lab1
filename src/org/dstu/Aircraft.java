@@ -60,6 +60,7 @@ public abstract class Aircraft implements Comparable {
         System.out.println("Максимальная скорость: " + getSpeed());
     }
 
+
     @Override
     public int compareTo(Aircraft other) {
         return this.model.compareTo(other.model);
@@ -71,7 +72,7 @@ public abstract class Aircraft implements Comparable {
         if (obj == null || getClass() != obj.getClass()) return false;
         Aircraft aircraft = (Aircraft) obj;
         return model.equals(aircraft.model) &&
-                manufacturer.equals(aircraft.manufacturer)&&
+                manufacturer.equals(aircraft.manufacturer);
 
     }
 }

@@ -40,4 +40,5 @@ public class Helicopter extends Aircraft implements AircraftOperations{
         System.out.println("Грузоподъёмность: " + getPayload());
         System.out.println("Максимальная скорость: " + getSpeed());
     }
+
 }
